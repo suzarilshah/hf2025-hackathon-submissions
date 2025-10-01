@@ -1,7 +1,7 @@
 # Hackathon Submission: <PROJECT_NAME>
 
 ## GitHub handle
-_Enter your GitHub handle_
+@suzarilshah
 
 <!--
 @adityaoberai
@@ -9,13 +9,15 @@ _Enter your GitHub handle_
 
 ## Project Title
 _What is the name of your project?_
-
+FlowFi
 <!--
 CodeCapture
 -->
 
 ## Project Description    
 _What have you built during the hackathon?_
+FlowFi is a comprehensive accounting web application designed specifically for Small and Medium Businesses (SMBs) to streamline financial management, automate expense categorization, and provide AI-powered insights for better cash flow management.
+The platform addresses critical pain points in SMB accounting: manual expense categorization, poor cash flow visibility, inefficient customer payment tracking, and lack of predictive financial insights. FlowFi targets Malaysian SMBs requiring IFRS compliance while providing intelligent automation to reduce manual accounting workload.
 
 <!--
 The project I created is...
@@ -30,6 +32,13 @@ The reason I chose this idea/project was...
 
 ## Tech Stack    
 _How have you built this project? Mention the technologies/methods/platforms you used to build your project_
+Frontend: React@18 + ShadCN UI + TailwindCSS@3 + Vite + TypeScript - served on Azure Web Static page
+Backend: Appwrite Function
+Auth: Appwrite Auth
+Database: Appwrite Database
+File Storage: Appwrite Storage
+AI/ML Services: Azure AI Foundry - GPT-5
+Natural Language Search: Azure Document Intelligence + Azure AI Search
 
 <!--
 The technologies I used...
@@ -37,7 +46,10 @@ The technologies I used...
 
 ### Appwrite products
 _Select all the Appwrite products you have used in your project_
-
+Appwrite Function
+Appwrite Auth
+Appwrite Database
+Appwrite Storage
 <!--
 Update the checkbox to [x] for the products used.
 
@@ -46,10 +58,10 @@ e.g.:
 - [x] Auth 
 -->
 
-- [ ] Auth
-- [ ] Databases
-- [ ] Storage
-- [ ] Functions
+- [X] Auth
+- [X] Databases
+- [X] Storage
+- [X] Functions
 - [ ] Messaging
 - [ ] Realtime
 - [ ] Sites
